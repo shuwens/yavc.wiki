@@ -11,4 +11,6 @@ Plug 'cocopon/iceberg.vim'
 Plug 'nanotech/jellybeans.vim'
 Plug 'arcticicestudio/nord-vim'
 Plug 'jonsmithers/apprentice-lightline-experimental'
+Plug 'NLKNguyen/papercolor-theme'
+Plug 'google/vim-colorscheme-primary'
 ```
